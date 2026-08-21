@@ -1,6 +1,6 @@
 # wame
 
-A single-file static PWA for opening a new WhatsApp chat from a phone number.
+A static PWA for opening a new WhatsApp chat from a phone number.
 
 The app is intentionally minimal:
 
@@ -8,7 +8,7 @@ The app is intentionally minimal:
 - a tiny inline script to normalize phone numbers and open WhatsApp
 - one centered phone input named `phone-number`
 - one WhatsApp button labeled `Open in WhatsApp`
-- inline PWA manifest metadata
+- PWA manifest metadata using `assets/icon.png` as the app icon
 
 ## Run Locally
 

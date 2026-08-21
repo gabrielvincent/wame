@@ -1,0 +1,16 @@
+{
+  "name": "WhatsApp Opener",
+  "short_name": "WA Open",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f6f7f8",
+  "theme_color": "#25d366",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "700x700",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
